@@ -1,0 +1,10 @@
+Model: Logistic Regression
+
+Accuracy:  0.80
+Precision: 0.78
+Recall:    0.73
+F1-Score:  0.76
+
+Confusion Matrix:
+[[90 15]
+ [20 54]]
